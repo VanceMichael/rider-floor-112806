@@ -7,7 +7,8 @@
     "node": "22.23.4"
   },
   "scripts": {
-    "start": "node sim/partner.mjs",
+    "start": "node src/server.mjs",
+    "partner": "node sim/partner.mjs",
     "test": "node --test test/*.test.mjs"
   }
 }
