@@ -1,0 +1,30 @@
+[
+  {
+    "ref": "EA7",
+    "job": "J31",
+    "month": "2026-12",
+    "kind": "delivery",
+    "fen": 900
+  },
+  {
+    "ref": "EA8",
+    "job": "J31",
+    "month": "2027-01",
+    "kind": "subsidy",
+    "fen": 380
+  },
+  {
+    "ref": "EA9",
+    "job": "J31",
+    "month": "2027-01",
+    "kind": "tip",
+    "fen": 600
+  },
+  {
+    "ref": "E10",
+    "job": "J31",
+    "month": "2027-01",
+    "kind": "reimbursement",
+    "fen": 220
+  }
+]

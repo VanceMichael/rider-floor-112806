@@ -1,0 +1,43 @@
+[
+  {
+    "site": "E",
+    "seq": 1,
+    "rider": "R1",
+    "duty": "D8",
+    "job": "J31",
+    "from": "2026-12-31T15:10:00Z",
+    "until": "2026-12-31T16:12:00Z",
+    "kind": "dispatch"
+  },
+  {
+    "site": "W",
+    "seq": 1,
+    "rider": "R1",
+    "duty": "D8",
+    "job": "J31",
+    "from": "2026-12-31T15:50:00Z",
+    "until": "2026-12-31T16:25:00Z",
+    "kind": "dispatch"
+  },
+  {
+    "site": "E",
+    "seq": 2,
+    "rider": "R1",
+    "duty": "D8",
+    "job": "J31",
+    "from": "2026-12-31T16:25:00Z",
+    "until": "2026-12-31T16:45:00Z",
+    "kind": "claimed_wait"
+  },
+  {
+    "site": "E",
+    "seq": 3,
+    "supersedes": 2,
+    "rider": "R1",
+    "duty": "D8",
+    "job": "J31",
+    "from": "2026-12-31T16:25:00Z",
+    "until": "2026-12-31T16:36:00Z",
+    "kind": "claimed_wait"
+  }
+]

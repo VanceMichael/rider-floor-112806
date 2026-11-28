@@ -1,0 +1,77 @@
+{
+  "routes": [
+    {
+      "method": "POST",
+      "path": "/cashier/batches",
+      "request": {
+        "batchRef": "P42",
+        "lines": [
+          {
+            "lineRef": "P42-1",
+            "rider": "R1",
+            "month": "2026-12",
+            "fen": 1391
+          },
+          {
+            "lineRef": "P42-2",
+            "rider": "R1",
+            "month": "2027-01",
+            "fen": 903
+          }
+        ]
+      },
+      "responses": [
+        [
+          202,
+          {
+            "accepted": true
+          }
+        ],
+        [
+          409,
+          {
+            "error": "existing_batch"
+          }
+        ]
+      ],
+      "notes": "财务以调用方 batchRef 定位原批，以 lineRef 标记逐笔资金，202 仅为收件。重送应使用原编号。"
+    },
+    {
+      "method": "GET",
+      "path": "/cashier/batches/P42",
+      "request": null,
+      "responses": [
+        [
+          200,
+          {
+            "lines": [
+              {
+                "lineRef": "P42-1",
+                "state": "paid",
+                "settledFen": 1391
+              }
+            ]
+          }
+        ],
+        [
+          200,
+          {
+            "lines": [
+              {
+                "lineRef": "P42-2",
+                "state": "rejected",
+                "settledFen": 0
+              },
+              {
+                "lineRef": "P42-1",
+                "state": "paid",
+                "settledFen": 1391
+              }
+            ]
+          }
+        ]
+      ],
+      "notes": "查询可先只有部分结果，顺序不定。paid 和 rejected 为最终逐笔结果，回报重复可见。"
+    }
+  ]
+}
